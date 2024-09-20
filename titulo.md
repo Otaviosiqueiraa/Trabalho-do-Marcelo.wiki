@@ -11,12 +11,16 @@ Pessoas que buscam emprego.
 Site.
 
 5-A empresa possui Marca ou Manual de Identidade Visual?
+Sim.
 
 6-Qual o objetivo do projeto?
+Divulgar emprego.
 
 7-Quais são os 3 principais concorrentes da empresa?
+Linkedin, facebook, google jobs.
 
 8-Quais são as 3 referências de sites modelo?
+Não tem referência
 
 9-Qual o prazo de lançamento do produto?
 Dia 19/11/2024.
