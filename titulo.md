@@ -1,5 +1,5 @@
 1-Qual o nome da empresa?
-JobFinder
+JobFinder.
 
 2-Qual o segmento da empresa?
 Divulgar vaga(s) de emprego e currículo(s).
